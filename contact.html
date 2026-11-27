@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | AZURE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">AZURE<span>.</span></a>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="article.html">Yachts</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="contact-page">
+    <p class="eyebrow">RESTONS EN CONTACT</p>
+    <h1>Parlons de votre prochain voyage.</h1>
+    <p class="intro">Une question sur AZURE ou sur notre magazine ? Retrouvez ici notre formulaire de contact de démonstration.</p>
+
+    <form class="contact-form" id="contact-form">
+      <label for="name">Nom</label>
+      <input id="name" name="name" type="text" placeholder="Votre nom" required>
+
+      <label for="email">Adresse e-mail</label>
+      <input id="email" name="email" type="email" placeholder="exemple@email.com" required>
+
+      <label for="message">Votre message</label>
+      <textarea id="message" name="message" rows="6" placeholder="Écrivez votre message..." required></textarea>
+
+      <button class="button" type="submit">Valider (démo)</button>
+      <p class="note">Démo locale uniquement : aucune donnée n'est transmise, enregistrée ou publiée.</p>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <script src="script.js" defer></script>
+
+  <footer>
+    <strong>AZURE.</strong>
+    <p>Explorez. Découvrez. Naviguez.</p>
+    <a href="index.html">Retour à l'accueil</a>
+    <p class="copyright">© 2026 AZURE - Prototype scolaire fictif</p>
+  </footer>
+</body>
+</html>
