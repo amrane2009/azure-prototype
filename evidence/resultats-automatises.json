@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-01",
+  "browser": "Chromium headless",
+  "automation": "Playwright 1.65.1",
+  "viewportHeight": 900,
+  "results": [
+    {
+      "id": "S03-01",
+      "action": "Ouvrir l’accueil et contrôler le titre et les trois cartes.",
+      "expected": "Page AZURE affichée avec trois fiches.",
+      "observed": "Titre « AZURE | Magazine nautique » ; 3 cartes présentes.",
+      "status": "OK"
+    },
+    {
+      "id": "S03-02",
+      "action": "Cliquer les liens Accueil, Yachts, Contact et le logo AZURE.",
+      "expected": "Chaque lien mène à sa page cible.",
+      "observed": "Yachts → article.html ; Contact → contact.html ; Accueil et logo → index.html.",
+      "status": "OK"
+    },
+    {
+      "id": "S03-03",
+      "action": "Ouvrir la fiche « Les nouveaux yachts de luxe en 2026 » depuis sa carte d’accueil.",
+      "expected": "La fiche yachts s’affiche.",
+      "observed": "article.html ; titre « Les nouveaux yachts de luxe en 2026 ».",
+      "status": "OK"
+    },
+    {
+      "id": "S03-04",
+      "action": "Ouvrir la fiche « La marina de Saint-Tropez » depuis sa carte d’accueil.",
+      "expected": "La fiche Saint-Tropez s’affiche.",
+      "observed": "marina.html ; titre « La marina de Saint-Tropez ».",
+      "status": "OK"
+    },
+    {
+      "id": "S03-05",
+      "action": "Ouvrir la fiche « Les îles Baléares » depuis sa carte d’accueil.",
+      "expected": "La fiche Baléares s’affiche.",
+      "observed": "baleares.html ; titre « Les îles Baléares ».",
+      "status": "OK"
+    },
+    {
+      "id": "S03-06",
+      "action": "Utiliser le lien de retour depuis article.html.",
+      "expected": "Retour à l’accueil.",
+      "observed": "Navigation vers index.html ; titre « AZURE | Magazine nautique ».",
+      "status": "OK"
+    },
+    {
+      "id": "S03-07",
+      "action": "Utiliser le lien de retour depuis marina.html.",
+      "expected": "Retour à l’accueil.",
+      "observed": "Navigation vers index.html ; titre « AZURE | Magazine nautique ».",
+      "status": "OK"
+    },
+    {
+      "id": "S03-08",
+      "action": "Utiliser le lien de retour depuis baleares.html.",
+      "expected": "Retour à l’accueil.",
+      "observed": "Navigation vers index.html ; titre « AZURE | Magazine nautique ».",
+      "status": "OK"
+    },
+    {
+      "id": "S03-09",
+      "action": "Soumettre le formulaire vide.",
+      "expected": "Le navigateur bloque la soumission et signale un champ requis.",
+      "observed": "Champ Nom invalide (required) ; aucun message de confirmation.",
+      "status": "OK"
+    },
+    {
+      "id": "S03-10",
+      "action": "Soumettre le formulaire avec une adresse e-mail invalide.",
+      "expected": "La validation native rejette l’adresse e-mail.",
+      "observed": "E-mail invalide détecté ; aucune confirmation.",
+      "status": "OK"
+    },
+    {
+      "id": "S03-11",
+      "action": "Soumettre le formulaire avec des valeurs valides.",
+      "expected": "La démo affiche une confirmation et ne transmet aucune donnée.",
+      "observed": "Confirmation « Démonstration : formulaire vérifié, aucune donnée transmise » ; URL inchangée (contact.html).",
+      "status": "OK"
+    },
+    {
+      "id": "S03-12",
+      "action": "Contrôler le responsive aux largeurs 1366, 768, 375 et 320 px.",
+      "expected": "Pas de débordement horizontal ; grille 3, 2, 1, 1 colonne.",
+      "observed": [
+        "1366px : largeur du contenu 1366px, 3 colonnes sur l’accueil ; aucune page ne déborde ; en-tête horizontal.",
+        "768px : largeur du contenu 768px, 2 colonnes sur l’accueil ; aucune page ne déborde ; en-tête horizontal.",
+        "375px : largeur du contenu 375px, 1 colonne sur l’accueil ; aucune page ne déborde ; en-tête empilé.",
+        "320px : largeur du contenu 320px, 1 colonne sur l’accueil ; aucune page ne déborde ; en-tête empilé."
+      ],
+      "status": "OK",
+      "screenshots": [
+        "recette-1366px.png",
+        "recette-768px.png",
+        "recette-375px.png",
+        "recette-320px.png"
+      ]
+    }
+  ],
+  "passed": 12,
+  "failed": 0
+}
